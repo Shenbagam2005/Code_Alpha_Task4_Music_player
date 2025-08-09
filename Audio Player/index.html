@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3 Song Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="player">
+        <img id="cover" src="img1.jpg" alt="Album Art">
+        <h2 id="title">Song Title</h2>
+        <h3 id="artist">Artist Name</h3>
+        
+        <audio id="audio"></audio>
+
+        <div class="controls">
+            <button id="prev">⏮</button>
+            <button id="play">▶</button>
+            <button id="next">⏭</button>
+        </div>
+
+        <input type="range" id="progress" value="0" step="1">
+        <div class="time">
+            <span id="current">0:00</span>
+            <span id="duration">0:00</span>
+        </div>
+
+        <label>Volume: 
+            <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+        </label>
+    </div>
+    <script>
+    let songs = [
+    {
+        name: "Jingucha",
+        artist: "AR Rahuman",
+        img: "img/image2.jpg",
+        src: "Music/song1.mp3"
+    },
+    {
+        name: "Kenjurane",
+        artist: "Sonthosh Narayanan",
+        img: "img/image4.jpg",
+        src: "Music/song2.mp3"
+    },
+    {
+        name: "Mutha Mazhai",
+        artist: "chinmayi",
+        img: "img/image3.jpg",
+        src: "Music/song3.mp3"
+    },
+    {
+        name:"kanima",
+        artist:"sonthosh narayanan",
+        img:"img/image1.jpg",
+        src:"Music/song4.mp3"
+    },
+    {
+        name:"En kadhal solla",
+        artist:"Yuvan Shankar raja",
+        img:"img/image5.webp",
+        src:"Music/song5.mp3"
+    }
+];
+
+
+</script>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
